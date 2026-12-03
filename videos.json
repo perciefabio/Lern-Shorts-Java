@@ -299,5 +299,12 @@
   "sub": "Java · 6.1",
   "src": "videos/6.1-9.mp4",
   "poster": "videos/6.1-9.jpg"
+ },
+ {
+  "id": "6.2-1",
+  "title": "Was hinter dem Zifferblatt steckt",
+  "sub": "Java · 6.2",
+  "src": "videos/6.2-1.mp4",
+  "poster": "videos/6.2-1.jpg"
  }
 ]
