@@ -362,5 +362,12 @@
   "sub": "Java · 7.3",
   "src": "videos/7.3-3.mp4",
   "poster": "videos/7.3-3.jpg"
+ },
+ {
+  "id": "7.3-4",
+  "title": "Eine Zeile mit einem Pfeil",
+  "sub": "Java · 7.3",
+  "src": "videos/7.3-4.mp4",
+  "poster": "videos/7.3-4.jpg"
  }
 ]
