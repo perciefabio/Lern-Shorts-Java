@@ -138,5 +138,12 @@
   "sub": "Java · 3.1",
   "src": "videos/3.1-6.mp4",
   "poster": "videos/3.1-6.jpg"
+ },
+ {
+  "id": "3.1-9",
+  "title": "Das Museum mit zwei Sälen",
+  "sub": "Java · 3.1",
+  "src": "videos/3.1-9.mp4",
+  "poster": "videos/3.1-9.jpg"
  }
 ]
