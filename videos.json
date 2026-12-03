@@ -89,5 +89,12 @@
   "sub": "Java · 2.1",
   "src": "videos/2.1-8.mp4",
   "poster": "videos/2.1-8.jpg"
+ },
+ {
+  "id": "2.2-3",
+  "title": "Das Pizzastück, das Java weglässt",
+  "sub": "Java · 2.2",
+  "src": "videos/2.2-3.mp4",
+  "poster": "videos/2.2-3.jpg"
  }
 ]
