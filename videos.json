@@ -21,6 +21,13 @@
   "poster": "videos/1.1-10.jpg"
  },
  {
+  "id": "1.2-12",
+  "title": "Der Vorhang, der auf ein Stichwort wartet",
+  "sub": "Java · 1.2",
+  "src": "videos/1.2-12.mp4",
+  "poster": "videos/1.2-12.jpg"
+ },
+ {
   "id": "1.2-8",
   "title": "Vom Notenblatt zur Platte",
   "sub": "Java · 1.2",
