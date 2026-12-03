@@ -327,5 +327,12 @@
   "sub": "Java · 6.3",
   "src": "videos/6.3-9.mp4",
   "poster": "videos/6.3-9.jpg"
+ },
+ {
+  "id": "7.1-6",
+  "title": "Der Gashahn kommt immer dran",
+  "sub": "Java · 7.1",
+  "src": "videos/7.1-6.mp4",
+  "poster": "videos/7.1-6.jpg"
  }
 ]
