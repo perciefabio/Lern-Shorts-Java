@@ -355,5 +355,12 @@
   "sub": "Java · 7.2",
   "src": "videos/7.2-6.mp4",
   "poster": "videos/7.2-6.jpg"
+ },
+ {
+  "id": "7.3-3",
+  "title": "Einmal dasselbe, bitte",
+  "sub": "Java · 7.3",
+  "src": "videos/7.3-3.mp4",
+  "poster": "videos/7.3-3.jpg"
  }
 ]
