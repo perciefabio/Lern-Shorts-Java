@@ -124,5 +124,12 @@
   "sub": "Java · 2.4",
   "src": "videos/2.4-6.mp4",
   "poster": "videos/2.4-6.jpg"
+ },
+ {
+  "id": "2.4-4",
+  "title": "Die Tafel, die jede Pause leer ist",
+  "sub": "Java · 2.4",
+  "src": "videos/2.4-4.mp4",
+  "poster": "videos/2.4-4.jpg"
  }
 ]
