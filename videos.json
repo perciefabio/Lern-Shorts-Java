@@ -166,5 +166,12 @@
   "sub": "Java · 3.3",
   "src": "videos/3.3-9.mp4",
   "poster": "videos/3.3-9.jpg"
+ },
+ {
+  "id": "3.3-1",
+  "title": "Drei Fragen im Notizbuch",
+  "sub": "Java · 3.3",
+  "src": "videos/3.3-1.mp4",
+  "poster": "videos/3.3-1.jpg"
  }
 ]
