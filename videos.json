@@ -292,5 +292,12 @@
   "sub": "Java · 6.1",
   "src": "videos/6.1-6.mp4",
   "poster": "videos/6.1-6.jpg"
+ },
+ {
+  "id": "6.1-9",
+  "title": "Der Auftrag ohne Anleitung",
+  "sub": "Java · 6.1",
+  "src": "videos/6.1-9.mp4",
+  "poster": "videos/6.1-9.jpg"
  }
 ]
