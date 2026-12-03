@@ -194,5 +194,12 @@
   "sub": "Java · 4.2",
   "src": "videos/4.2-8.mp4",
   "poster": "videos/4.2-8.jpg"
+ },
+ {
+  "id": "4.2-6",
+  "title": "Zwei Fernbedienungen, ein Fernseher",
+  "sub": "Java · 4.2",
+  "src": "videos/4.2-6.mp4",
+  "poster": "videos/4.2-6.jpg"
  }
 ]
