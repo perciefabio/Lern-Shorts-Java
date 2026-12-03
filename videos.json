@@ -215,5 +215,12 @@
   "sub": "Java · 4.3",
   "src": "videos/4.3-5.mp4",
   "poster": "videos/4.3-5.jpg"
+ },
+ {
+  "id": "4.4-1",
+  "title": "Ein Wort auf der Preisliste",
+  "sub": "Java · 4.4",
+  "src": "videos/4.4-1.mp4",
+  "poster": "videos/4.4-1.jpg"
  }
 ]
