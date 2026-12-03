@@ -145,5 +145,12 @@
   "sub": "Java · 3.1",
   "src": "videos/3.1-9.mp4",
   "poster": "videos/3.1-9.jpg"
+ },
+ {
+  "id": "3.2-3",
+  "title": "Der Automat, der nichts hergibt",
+  "sub": "Java · 3.2",
+  "src": "videos/3.2-3.mp4",
+  "poster": "videos/3.2-3.jpg"
  }
 ]
