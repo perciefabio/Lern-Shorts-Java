@@ -152,5 +152,12 @@
   "sub": "Java · 3.2",
   "src": "videos/3.2-3.mp4",
   "poster": "videos/3.2-3.jpg"
+ },
+ {
+  "id": "3.2-17",
+  "title": "Der Wegwerf-Test",
+  "sub": "Java · 3.2",
+  "src": "videos/3.2-17.mp4",
+  "poster": "videos/3.2-17.jpg"
  }
 ]
