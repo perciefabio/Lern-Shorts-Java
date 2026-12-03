@@ -306,5 +306,12 @@
   "sub": "Java · 6.2",
   "src": "videos/6.2-1.mp4",
   "poster": "videos/6.2-1.jpg"
+ },
+ {
+  "id": "6.2-8",
+  "title": "Jeder Stecker passt",
+  "sub": "Java · 6.2",
+  "src": "videos/6.2-8.mp4",
+  "poster": "videos/6.2-8.jpg"
  }
 ]
