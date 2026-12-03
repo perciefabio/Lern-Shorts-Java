@@ -201,5 +201,12 @@
   "sub": "Java · 4.2",
   "src": "videos/4.2-6.mp4",
   "poster": "videos/4.2-6.jpg"
+ },
+ {
+  "id": "4.3-3",
+  "title": "Herr Winter und die Suite Winter",
+  "sub": "Java · 4.3",
+  "src": "videos/4.3-3.mp4",
+  "poster": "videos/4.3-3.jpg"
  }
 ]
