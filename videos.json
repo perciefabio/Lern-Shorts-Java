@@ -257,5 +257,12 @@
   "sub": "Java · 5.1",
   "src": "videos/5.1-6.mp4",
   "poster": "videos/5.1-6.jpg"
+ },
+ {
+  "id": "5.2-7",
+  "title": "Der Karton mit der Aufschrift Object",
+  "sub": "Java · 5.2",
+  "src": "videos/5.2-7.mp4",
+  "poster": "videos/5.2-7.jpg"
  }
 ]
