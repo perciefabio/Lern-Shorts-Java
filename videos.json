@@ -187,5 +187,12 @@
   "sub": "Java · 4.1",
   "src": "videos/4.1-7.mp4",
   "poster": "videos/4.1-7.jpg"
+ },
+ {
+  "id": "4.2-8",
+  "title": "Die letzte Station am Band",
+  "sub": "Java · 4.2",
+  "src": "videos/4.2-8.mp4",
+  "poster": "videos/4.2-8.jpg"
  }
 ]
