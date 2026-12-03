@@ -159,5 +159,12 @@
   "sub": "Java · 3.2",
   "src": "videos/3.2-17.mp4",
   "poster": "videos/3.2-17.jpg"
+ },
+ {
+  "id": "3.3-9",
+  "title": "Der Kurs, der leer bleiben darf",
+  "sub": "Java · 3.3",
+  "src": "videos/3.3-9.mp4",
+  "poster": "videos/3.3-9.jpg"
  }
 ]
