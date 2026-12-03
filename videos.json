@@ -264,5 +264,12 @@
   "sub": "Java · 5.2",
   "src": "videos/5.2-7.mp4",
   "poster": "videos/5.2-7.jpg"
+ },
+ {
+  "id": "5.2-11",
+  "title": "Ein Piep statt zwei Zeilen",
+  "sub": "Java · 5.2",
+  "src": "videos/5.2-11.mp4",
+  "poster": "videos/5.2-11.jpg"
  }
 ]
